@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "name": "SensusCarPlay Vehicle Builds",
+  "discoverable": false,
+  "apps": [
+    {
+      "id": "0x000000E9",
+      "name": "SensusCarPlay",
+      "version": "1.0.21-v-f5d5c05",
+      "versionCode": 1077,
+      "summary": "CarPlay on the whole centre screen and the map on the driver display. Based on LIVI.",
+      "author": "SensusPlay",
+      "url": "packages/0x000000E9-1.0.21-v-f5d5c05.zip",
+      "size": 375882,
+      "sha256": "2873a379b3e678b1c24adfa3464ffa6852c58dc78873962a6ec4e9f1714711ff",
+      "ihu": [
+        "3.2"
+      ]
+    }
+  ]
+}
